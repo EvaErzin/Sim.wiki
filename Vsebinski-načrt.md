@@ -5,3 +5,7 @@
 * Na vrhu je izpisano ime igralca, ki je trenutno na potezi
 * Ko igralec klikne na črto, se ta obarva z njegovo barvo
 * Ko eden od igralcev izgubi, se na ekran izpiše 'KONEC IGRE' ter ime zmagovalca
+
+# Igranje računalnika
+
+# Načrt strukture programa
