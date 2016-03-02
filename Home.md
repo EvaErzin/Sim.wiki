@@ -1,1 +1,1 @@
-Welcome to the Sim wiki!
+Vsebinski načrt se nahaja na naslovu https://github.com/EvaErzin/Sim/wiki/Vsebinski-na%C4%8Drt.
