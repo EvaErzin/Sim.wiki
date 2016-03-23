@@ -79,6 +79,7 @@ s svojim razredom. Objekt, ki predstavlja igralca, mora imeti naslednje metode:
 * `igraj(self)`: GUI pokliče to metodo, ko je igralec na potezi
 * `klik(self, i, j)`: GUI pokliče to metodo, če je igralec na potezi in je uporabnik kliknil polje `(i,j)` na plošči
 * `prekini(self)`
+
 ##### Razred `Clovek`
 
 Igralec je človek, potezo dobi s klikom na miško.
