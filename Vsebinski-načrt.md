@@ -2,12 +2,12 @@
 
 ## Opis aplikacije
 
-V glavnem oknu aplikacije dva igralca igrata [sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)). Vsak od igralcev je lahko človek ali računalnik. 
+Ob zagonu aplikacije se odpre glavno okno z igralno ploščo, na kateri lahko dva igralca igrata [sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)). Vsak od igralcev je lahko človek ali računalnik. 
 Človek igra tako, da označi dve različni piki in s tem nariše črto med njima. 
 
 Aplikacija je v enem od treh stanj:
 
-1. Začetek - uporabnik izbere eno od štirih možnostih igranja:
+1. Začetek - uporabnik izbere eno od štirih možnostih igranja (če ne izbere ničesar, so privzete nastavitve človek - človek):
    * človek - človek
    * človek - računalnik
    * računalnik - človek
